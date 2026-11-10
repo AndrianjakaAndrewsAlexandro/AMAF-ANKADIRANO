@@ -1,4 +1,4 @@
-const CACHE_NAME = "amaf-ankad-v3";
+const CACHE_NAME = "amaf-farafa-v4";
 const urlsToCache = [
     "./",
     "./index.html",

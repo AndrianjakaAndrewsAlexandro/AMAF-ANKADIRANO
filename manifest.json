@@ -1,8 +1,8 @@
 {   
     "id": "./",
-    "name": "AMAF Ankadirano",
-    "short_name": "AMAF Ank",
-    "description": "Site officiel de l'eglise Adventiste AMAF Ankadirano",
+    "name": "AMAF Farafangana",
+    "short_name": "AMAF Farafanagana",
+    "description": "Site officiel de l'eglise Adventiste AMAF Farafangana",
     "start_url": "./index.html", 
     "scope": "./",
     "display": "standalone",
