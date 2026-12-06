@@ -27,6 +27,11 @@
             margin-block: 4vw;
         }
 
+        .main_title{
+            text-align: center;
+            color: var(--blue-adv);
+        }
+
         .section_ministere{
             display: flex;
             flex-direction: column;
@@ -75,6 +80,8 @@
         #texte-container{
             width: 90%;
         }
+
+        
 
 
         /*---------------RESPONSIVITE-------------------*/
