@@ -170,6 +170,30 @@
             .evenement_grid_item{
                 border-radius: 4vw;
             }
+
+        }
+
+        @media (max-width: 564px){
+            .nav2{
+                bottom: 6vw;
+                right: 4vw;
+            }
+
+            .nav2 li{
+                padding: 2vw;
+            }
+
+            .nav2 a{
+                font-size: calc(2.1vw + 10px);
+            }
+
+            .open_nav2{
+                font-size: calc(2.1vw + 10px);
+                bottom: 6vw;
+                right: 4vw;
+                padding-inline: 4vw;
+                padding-block: 2vw;
+            }
         }
 
        
