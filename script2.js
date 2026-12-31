@@ -68,8 +68,18 @@
             });
         });
 
-  
+        // Les fonctions de la nav2
+        const nav2 = document.getElementById("nav2");
+        const close_nav2 = document.getElementById("close_nav2");
+        const open_nav2 = document.getElementById("open_nav2");
+        
+        open_nav2.addEventListener("click", () => {
+            nav2.classList.add("open");
+        })
 
+        close_nav2.addEventListener("click", () => {
+            nav2.classList.remove("open");
+        })
         
 
 

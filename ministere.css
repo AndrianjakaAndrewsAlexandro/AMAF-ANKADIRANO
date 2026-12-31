@@ -63,6 +63,10 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
         }
 
+        .section_ministere h1{
+            text-align: center;
+        }
+
         .container{
             width: 80%;
             margin-block: 2vw;
@@ -79,6 +83,64 @@
 
         #texte-container{
             width: 90%;
+        }
+
+        .nav2{
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--blue-adv);
+            position: fixed;
+            bottom: 2vw;
+            right: 2vw;
+            border-radius: 2vw;
+            padding: 1vw;
+            gap: 1vw;
+            z-index: 100;
+            visibility: hidden;
+        }
+
+        .nav2 li{
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            text-align: center;
+            background-color: var(--blue-adv);
+            border: 2px solid var(--light-gray);
+            padding: 1vw;
+            border-radius: 2vw;
+        }
+
+        .nav2 a{
+            color: var(--gold-adv);
+            text-decoration: none;
+        }
+
+        .nav2.open{
+            visibility: visible;
+        }
+
+        .open_nav2{
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--blue-adv);
+            position: fixed;
+            bottom: 2vw;
+            right: 2vw;
+            border-radius: 2vw;
+            padding-inline: 3vw;
+            padding-block: 1vw;
+            gap: 1vw;
+            color: var(--gold-adv);
+            cursor: pointer;
+        }
+
+        .close_nav2{
+            cursor: pointer;
+            color: var(--light-gray);
         }
 
         
