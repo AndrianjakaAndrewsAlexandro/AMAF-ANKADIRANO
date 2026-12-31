@@ -107,7 +107,7 @@
             justify-content: space-evenly;
             text-align: center;
             background-color: var(--blue-adv);
-            border: 2px solid var(--light-gray);
+            border: 1px solid var(--blue-adv);
             padding: 1vw;
             border-radius: 2vw;
         }
