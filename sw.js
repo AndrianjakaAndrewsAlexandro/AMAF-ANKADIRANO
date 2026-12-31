@@ -4,6 +4,7 @@ const urlsToCache = [
     "./index.html",
     "./style.css",
     "./script.js",
+    "./script2.js",
     "./ministere.html",
     "./ministere.css",
     "./manifest.json",
@@ -18,7 +19,17 @@ const urlsToCache = [
     "./Images/AMAF_Ankadirano_outside.jpg",
     "./Images/AMAF_log.jpg",
     "./Images/sekoly_sabata.png",
-    "./Images/mja.jpg"
+    "./Images/mja.jpg",
+    "./Images/minenf_morafeno.jpg",
+    "./Images/fipia_sda_logo.jpg",
+    "./Images/fipikri_sda_logo",
+    "./Images/evenement_lasy_vangaindrano_2026.jpg",
+    "./Images/education_sda_logo.jpg",
+    "./Images/fahasalamana_sda_logo.jpg",
+    "./Images/amaf_morafeno.jpg",
+    "./Images/mja_morafeno.jpg",
+    "./Images/oneVoice_sda_logo.jpg",
+    "./Images/parl_sda_logo.jpg"
 ];
 
 // Installation de service worker
